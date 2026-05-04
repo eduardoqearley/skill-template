@@ -1,0 +1,5 @@
+# SKL default configuration
+# Copy to ~/.config/SKL/config.yaml to override
+
+# db_path: ~/.local/share/SKL/SKL.db
+# log_path: ~/.local/share/SKL/logs/SKL.log
